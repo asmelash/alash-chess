@@ -1,7 +1,3 @@
-# alash-chess
-Interactive chess game featuring full rule validation, move history, and clean gameplay.
-[Play Alash Chess](https://asmelash.github.io/alash-chess/)
-
 # Alash Chess
 
 A 2.5D/2D browser chess studio featuring an ELO-calibrated AI engine, adaptive 5-game rating placement, live position evaluation, algebraic move review, and tactical mate puzzles.
